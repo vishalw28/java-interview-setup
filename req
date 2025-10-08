@@ -1,0 +1,26 @@
+Hi Vishal,
+
+Screening Interview
+Welcome to the screening interview! For this exercise, 
+
+1) we are going to implement a simple CRUD API using Spring Boot and JPA. => DONE
+
+2) Build a microservice that will return metadata for movies that will power a website similar to IMDb.com.
+Your API should be able to do the following:
+
+
+2.1) Create an individual movie. => DONE
+2.2) Search for movies by their title and release year.=> DONE
+2.3) For the sake of time, you do not need to implement the Read, Update, or Delete endpoints. Please only implement the create and search endpoints.
+A movie consists of the following data:
+ID
+Title
+Release Year
+
+
+Please implement all of the necessary classes and configuration in order to support the specified APIs above. We have already added H2 database configuration to the repository for your convenience—you can use it as an in-memory database during this task.
+
+We expect the code to be production quality including adequate automated testing. This code should meet the standards you would expect for a pull request to be merged into the production environment.
+You will have 1 hour to complete this task.
+At the end of the interview, please zip up your source code and email it to us. Please don’t add more code after the interview is concluded.
+
